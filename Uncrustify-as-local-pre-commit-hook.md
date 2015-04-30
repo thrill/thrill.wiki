@@ -13,9 +13,11 @@ In das git-Repository wechseln, in dem der hook aktiv sein soll:
     cd ~/projects/PdF/proto2/
     cd .git/hooks
     wget https://raw.githubusercontent.com/githubbrowser/Pre-commit-hooks/master/pre-commit-uncrustify
+    wget https://raw.githubusercontent.com/githubbrowser/Pre-commit-hooks/master/canonicalize_filename.sh
     rm pre-commit.sample
     mv pre-commit-uncrustify pre-commit
     chmod +x pre-commit
+    chmod +x canonicalize_filename.sh
 
 pre-commit bearbeiten:
 
