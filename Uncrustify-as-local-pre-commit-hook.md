@@ -1,9 +1,9 @@
 Git Hooks ermöglichen es Scripte lokal auszuführen, je nachdem wo man im Workflow ist. Wir wollen uncrustify immer dann ausführen, wenn man `git commit` ausführt. Dabei schaut sich uncrustify nur die Dateien an die committed werden. Den Hook kann für jedes Repository einzeln einrichten.
 
-Uncrustify nach /usr/bin installieren (braucht Version 0.60+)
+Uncrustify nach /usr/bin installieren (braucht Version 0.61)
 
     cd /tmp
-    git clone git@github.com:bengardner/uncrustify.git
+    git clone -b uncrustify-0.61 git@github.com:bengardner/uncrustify.git
     cd uncrustify
     ./configure && make
     sudo mv src/uncrustify /usr/bin
