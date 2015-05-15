@@ -10,6 +10,7 @@ Uncrustify nach /usr/bin installieren (braucht Version 0.61)
 
 In das git-Repository wechseln, in dem der hook aktiv sein soll:
 
+    // or whatever your path is
     cd ~/projects/PdF/proto2/
     cd .git/hooks
     wget https://raw.githubusercontent.com/githubbrowser/Pre-commit-hooks/master/pre-commit-uncrustify
@@ -21,6 +22,7 @@ In das git-Repository wechseln, in dem der hook aktiv sein soll:
 
 pre-commit bearbeiten:
 
+    // or whatever your path is
     CONFIG="~/projects/PdF/c7a/misc/uncrustify.cfg"
     SOURCE_LANGUAGE="CPP"
     DELETE_OLD_PATCHES=true
