@@ -12,6 +12,20 @@ With SSH:
 
 Replace `uagvu` with your handle. Also works from outside the KIT network (did not work for me from eduroam -ts).
 
+For lazy people add an alias to ~/.ssh/config
+
+    Host cluster
+        User uxxxxx
+        Hostname bwunicluster.scc.kit.edu
+
+Then copy your public ssh key to the cluster
+
+    ssh-copy-id cluster
+
+You can now login password-less with
+
+    ssh cluster
+
 ## Clong the c7a repo
 
 Use `unset SSH_ASKPASS` to disable UI password queries, so you can enter your git password.
