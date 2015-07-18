@@ -10,7 +10,7 @@ With SSH:
 
 `ssh uagvu@bwunicluster.scc.kit.edu`
 
-Replace `uagvu` with your handle. Also works from outside the KIT network. 
+Replace `uagvu` with your handle. Also works from outside the KIT network (did not work for me from eduroam -ts).
 
 ## Clong the c7a repo
 
