@@ -1,0 +1,31 @@
+## Account Creation and Credentials
+
+Please refer the [BW HPC wiki](http://www.bwhpc-c5.de/wiki/index.php/BwUniCluster_User_Access#Login). 
+
+Basically you use your u-account, but there are some forms to fill prior online. 
+
+## Login
+
+With SSH:
+
+`ssh uagvu@bwunicluster.scc.kit.edu`
+
+Replace `uagvu` with your handle. Also works from outside the KIT network. 
+
+## Clong the c7a repo
+
+Use `unset SSH_ASKPASS` to disable UI password queries, so you can enter your git password.
+
+Clone the repository with `https://emiswelt@github.com/PdF14-MR/c7a.git`, replace `emiswelt` by your username (or if you know my password, you can use `emiswelt` too :))
+
+## Compiling c7a on the HPC
+
+Use `module load compiler/gnu/4.9` to enable the g++ 4.9, which is needed to compile c++14. Then, excute the c7a compile script, `./compile.sh` in the c7a directory. 
+
+## Running jobs on the HPC manually
+
+todo.
+
+## Running c7a programs on HPC 
+
+todo.
