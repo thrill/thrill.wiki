@@ -38,7 +38,24 @@ Use `module load compiler/gnu/4.9` to enable the g++ 4.9, which is needed to com
 
 ## Running jobs on the HPC manually
 
-todo.
+Basically, jobs can be queued for execution using the `msub` tool. 
+[Relevant section in the BW HPC Wiki.](http://www.bwhpc-c5.de/wiki/index.php/Batch_Jobs)
+
+### Examples:
+
+Queue an interactive execution of `./invoke.sh`, with the name `test`, on a single machine,
+and with estimated running time of one second:
+
+`msub -I -V -N test -l nodes=1:ppn=1,walltime=0:00:01 ./invoke.sh`
+
+Queue a non-interactive execution of `./example.sh`, with the name `example`, on ten machines 
+with an estimated running time of one second and write the output to the file `example.out`:
+
+`msub -N example -l nodes=10:ppn=1,walltime=0:00:01 example.sh -o example.out`
+
+Note: If the output file is omitted, an output file name is generated from the job id. 
+
+## Monitoring jobs
 
 ## Running c7a programs on HPC 
 
