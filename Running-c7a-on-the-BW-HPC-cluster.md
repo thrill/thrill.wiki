@@ -55,8 +55,18 @@ with an estimated running time of one second and write the output to the file `e
 
 Note: If the output file is omitted, an output file name is generated from the job id. 
 
-## Monitoring jobs
+### Monitoring jobs
+
+It is possible to list all own queued, idle and running jobs with the `showq` command. 
+
+Details for a job can be shown with `checkjob`.
+
+### Remarks on file system
+
+The directories `$WORK` and `$HOME` are the same on each machine.
 
 ## Running c7a programs on HPC 
 
-todo.
+There is a helper script (`scripts/invoke.sh`) that wraps c7a applications and provides c7a with sufficient input arguments (rank and hostlist) to run on the BW HPC cluster. Since passing params trough `msub` is not possible, the command to execute and port to use are defined inside the script as variables that can be changed. 
+
+The script automatically parses the hostlist given by the SLURM resource management system and converts it into a representation suitable for invoking c7a. 
