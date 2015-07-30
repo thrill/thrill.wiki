@@ -67,11 +67,12 @@ The directories `$WORK` and `$HOME` are the same on each machine.
 
 ## Running c7a programs on HPC 
 
+**Important**: Before c7a can be executed, the gcc 4.9 module has to be loaded with `module load compiler/gnu/4.9`.
+
 There is a helper script (`invoke.sh`) that wraps c7a applications and provides c7a with sufficient input arguments (rank and hostlist) to run on the BW HPC cluster. Since passing params trough `msub` is not possible, the command to execute and port to use are defined inside the script as variables that can be changed. 
 
 The script automatically parses the hostlist given by the SLURM resource management system and converts it into a representation suitable for invoking c7a. 
 
 The helper script `invokeInteractive.sh` spawns an interactive version of the task given in invoke.sh on a single node. 
-
 
 The helper script `invokeCluster.sh` spawns the task given in invoke.sh on a number of nodes specified by the first parameter. 
