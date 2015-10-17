@@ -8,7 +8,7 @@ Basically you use your u-account, but there are some forms to fill prior online.
 
 With SSH:
 
-`ssh uagvu@bwunicluster.scc.kit.edu`
+`ssh uxxxx@bwunicluster.scc.kit.edu`
 
 Replace `uagvu` with your handle. Also works from outside the KIT network (did not work for me from eduroam -ts).
 
@@ -26,11 +26,9 @@ You can now login password-less with
 
     ssh cluster
 
-## Clong the c7a repo
+## Clong the thrill repo
 
-Use `unset SSH_ASKPASS` to disable UI password queries, so you can enter your git password.
-
-Clone the repository with `https://emiswelt@github.com/PdF14-MR/c7a.git`, replace `emiswelt` by your username (or if you know my password, you can use `emiswelt` too :))
+Clone the repository with `git clone https://github.com/thrill/thrill.git`.
 
 ## Compiling c7a on the HPC
 
